@@ -36,7 +36,7 @@ class Solution:
 
         return mid
 '''
-
+#think opposite 
 class Solution:
     def nthUglyNumber(self, n: int, a: int, b: int, c: int) -> int:
         ab = math.lcm(a,b)
